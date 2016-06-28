@@ -1,4 +1,5 @@
 # Synthesis for 2/1 Workshop
+PDF of the presentation at the 2/1 Workshop _(pushed back from 1/25 due to snow)_ can be found here: https://github.com/18F/atf-eregs/files/338033/ATFUserResearchReadout.pdf
 
 ## Who did we talk to this sprint?
 
