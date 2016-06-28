@@ -108,3 +108,10 @@ _Explosives occupational users:_
 - I own a quarry and need to use high explosives in my day to day business needs.
 - I own a fireworks shop, and sell them all year round.
 - I’m a big corporation who manufactures and sells explosives and other destructive devices. I may be one of the largest manufacturers in the US, but I may be considered a small business in the US government’s eyes. I belong to organizations like the IME, and have teams of 5 or so people to make sure I’m in compliance with all the organizations I need to be in compliance with. 
+
+---
+
+##### General background
+
+- [ATF regulatory environment research plan](https://github.com/18F/atf-eregs/wiki/research-plan) 
+- [Results - Synthesis for 2/1 Workshop](https://github.com/18F/atf-eregs/wiki/Results) < You are here!
