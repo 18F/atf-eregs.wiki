@@ -41,3 +41,9 @@ One/Two sprint(s) (depending on how recruiting goes) spent interviewing users of
 
 ### Phase 3: Synthesis and Recommendations
 From the previous two phases, we will have a solid foundation of interview notes, observations, and artifacts (documents, photos, and process indicators) to build on. From these, we will find patterns in the research through an iterative process of grouping similar research respondent responses and observations. These patterns will drive creation of concept sketches and prototype user flows.
+
+---
+
+##### General background
+
+- [ATF regulatory environment research plan](https://github.com/18F/atf-eregs/wiki/Generative-research-plan) < You are here!
