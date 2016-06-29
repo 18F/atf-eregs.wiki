@@ -9,9 +9,7 @@
 
 **Premise:** Based on the user research findings, what new features could help solve some of the problems? Participants were encouraged to think broadly, but if it was easier could focus on specific types of documents such as rulings, open letters, Q&As, etc… that could be brought into the tool.
 
-**Results:**
-
-General themes that were seen across almost all sketches:
+**Results - Themes that were seen across almost all sketches:**
 
 - Cross linking / referencing across all document types is needed 
 - A way to view documents other than regulations
@@ -111,5 +109,10 @@ This list could be the beginnings of a product roadmap. It allowed the group to 
   - These documents should be organized and presented in an intuitive way based on users’ current mental models
   - This organization can also help teach users how these documents relate to each other in the ATF arena
 
+---
 
+##### General background
 
+- [ATF regulatory environment research plan](https://github.com/18F/atf-eregs/wiki/research-plan) 
+- [Results - Synthesis for 2/1 Workshop](https://github.com/18F/atf-eregs/wiki/Results)
+- [Workshop takeaways and plans for the future](https://github.com/18F/atf-eregs/wiki/Workshop-takeaways-and-plans-for-the-future) < You are here!
