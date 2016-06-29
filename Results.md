@@ -116,3 +116,4 @@ _Explosives occupational users:_
 
 - [ATF regulatory environment research plan](https://github.com/18F/atf-eregs/wiki/research-plan) 
 - [Results - Synthesis for 2/1 Workshop](https://github.com/18F/atf-eregs/wiki/Results) < You are here!
+- [Workshop takeaways and plans for the future](https://github.com/18F/atf-eregs/wiki/Workshop-takeaways-and-plans-for-the-future)
