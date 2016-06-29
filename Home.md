@@ -14,6 +14,3 @@ Or, **you can view the live ATF site at https://atf-eregs.18f.gov/**.
 - [Results - Synthesis for 2/1 Workshop](https://github.com/18F/atf-eregs/wiki/Results)
 - [Workshop takeaways and plans for the future](https://github.com/18F/atf-eregs/wiki/Workshop-takeaways-and-plans-for-the-future)
 
----
-
-ATF eRegulations is part of a larger platform. Find out more at https://github.com/18F/eregs-platform/wiki
