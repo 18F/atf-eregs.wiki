@@ -8,6 +8,12 @@ eRegulations is an open-source platform for making regulations easier to find, r
 
 Or, **you can view the live ATF site at https://regulations.atf.gov/**. 
 
+## External users
+
+![Diagram of external user types](https://user-images.githubusercontent.com/10144074/28217968-148e4e56-6885-11e7-9e0a-230f7c107cec.png)
+
+External ATF eRegs users fall on a spectrum of occasional users (those who only work with regulated materials once or twice a year) and occupational users (those who work with regulated materials on a day-to-day basis). For firearms, occasional users could include a gun hobbyist who builds a couple guns a year, or an antique store owner who sometimes sells antique guns. Occupational users could be a small gun dealer or a corporate guns and parts manufacturer. For explosives, occasional users might include someone who organizes their town's 4th of July display or a farmer managing their land. Occupational users could be a year-round fireworks shop, a quarry, or a corporate explosives manufacturer. 
+
 ## Primary use cases
 
 ### Find
