@@ -8,6 +8,18 @@ eRegulations is an open-source platform for making regulations easier to find, r
 
 Or, **you can view the live ATF site at https://regulations.atf.gov/**. 
 
+## Primary use cases
+
+### Find
+I want to find all the regulations that pertain to me quickly, as well as appropriate related documentation. 
+
+### Read
+I want to be able to easily read the regulation online, on whatever device I have on hand.
+
+### Understand 
+I want to understand what the regulation means in terms of what I need to do.
+
+
 ## Phase 1
 
 ###  Research documents
