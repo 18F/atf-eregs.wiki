@@ -53,6 +53,7 @@ At the outset of phase 2 of the ATF eRegs project, our ATF stakeholders and the 
 * It doesn't have content related to the word around it, that is, if it doesn’t provide the context that the word or phrase appears in.
 
 > Display search results in chronological order. 
+
 **Note: we ran out of time on this one and we’ll need to follow up to get more clarity around the need.**  
 ### What problem will this solve? 
 * Ease of search for user.
