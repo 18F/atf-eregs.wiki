@@ -1,4 +1,4 @@
-# Related documents, print, and PDF, internal users
+# Internal users, related documents and print/PDF use
 
 _August 2017_
 
