@@ -177,7 +177,7 @@ We conducted five remote interviews with internal, ATF users who work with polic
 > “Not learning so much as reminding myself of the words. Reviewing the language to make sure the determination we’re coming from aligns with the language from Congress in the statute and the regulation itself.”
 
 > “When I worked in the first as an industry operations investigator, I was out doing compliance work. You don’t always have internet or cell phone access. They can be rural or places where there’s no electricity or no heat. In the field, it’s really important to have that copy available to look things up and answer questions.”
-### Internal users benefit from that familiarity when navigating the eRegs interface – external users may have a more difficult time. 
+#### Internal users benefit from that familiarity when navigating the eRegs interface – external users may have a more difficult time. 
 
 > “From experience and repetition, we know where it is. People may tab them or just know where it is.”
 
