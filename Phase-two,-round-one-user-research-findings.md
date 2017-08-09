@@ -86,7 +86,7 @@ We conducted five remote interviews with internal, ATF users who work with polic
 > “[If you had a magic wand what would you change?] Add reference to applicable docs in the righthand side. ATF procedure and rulings. Ruling a blanket variance or clarifiers what the law provides. Procedures is step by step on how to comply.”
 ##### Documents shared with licensees during a closing conversation
 > “[Any other docs you want to see?] Supplementation docs the the closing conversation. Best practice guide, safety security packet, contact info, outlines, fulfill sales.”
-### Users generally found the interface with the right-hand column to be pretty easy to use and understand.
+#### Users generally found the interface with the right-hand column to be pretty easy to use and understand.
 
 > [Had issues getting back to ruling with the multiple tabs.]
 
@@ -101,9 +101,9 @@ We conducted five remote interviews with internal, ATF users who work with polic
 > “When you click on a particular section, it populates any ruling that deals with that section.”
 
 > “I would like to see the ruling it amplifies, somewhere you could access it or reference it if you weren’t familiar with it.”
-## Print and PDF
-### Internal users only want print versions of an entire CFR part – they aren’t interested in printing out individual CFR sections from eRegs. 
-When they do refer to a few paragraphs of a regulation, it’s generally in digital form so they can send a link or copy/paste the text into a letter or email. 
+### Print and PDF
+#### Internal users only want print versions of an entire CFR part – they aren’t interested in printing out individual CFR sections from eRegs. 
+#### When they do refer to a few paragraphs of a regulation, it’s generally in digital form so they can send a link or copy/paste the text into a letter or email. 
 > “I wouldn’t [print] normally a singular reg. Unless there was a specific question and I need to provide a write doc around a specific reg and then can copy and paste from a single reg.” [in this example they used ‘reg’ to mean a single CFR section in the eRegs interface]
 
 > “It would be a real pain to have to print each one of these regulations separately. For the field, I would want a way to print all the regulations without having to print them separately.”
@@ -111,7 +111,7 @@ When they do refer to a few paragraphs of a regulation, it’s generally in digi
 > “I would only need to print it so I can see the really long sections and have it all in front of me at one time, if I really wanted to analyze it.”
 
 > “We wouldn’t really print out a page of a particular regulation.”
-### Internal users print CFR parts (and other documents) to send to licensees or the public, or to analyze or edit long passages. In some cases, internal users already have a hard copy of the Part.
+#### Internal users print CFR parts (and other documents) to send to licensees or the public, or to analyze or edit long passages. In some cases, internal users already have a hard copy of the part.
 
 > “And [we] used to give hard copy but now advise folks to get hard copy at GPO ($35) or download it off our website and take it to Kinkos. […] Many folks want hard copies. We try to provide options.”
 
@@ -124,7 +124,7 @@ When they do refer to a few paragraphs of a regulation, it’s generally in digi
 > “Printing: not very often at all. We do periodically get the paperback CFRs. ATF puts out the reference guide on the firearms side. Federal explosives laws and regulations on explosives side. It’s hard to get paper copy, but I am old school and like my old books. You can download them from the website. I’m usually pulling up a book or looking at the website, not printing them out.”
 
 > “I would probably have the print version, what we call the orange book, in hardcopy in my hand and downloaded prior to not having Wi-Fi.”
-### Some internal users know how to use a browser’s innate print function to print from eRegs, others add unnecessary steps, and still others are unable to figure out how to print at all.
+#### Some internal users know how to use a browser’s innate print function to print from eRegs, others add unnecessary steps, and still others are unable to figure out how to print at all.
 
 > “I don’t see a link to print. Let’s see what I get when I right-click it and look at it in the print format… Hmm, it doesn’t give me a preview so I don’t know what it’s like when I print it out.”
 
@@ -137,14 +137,14 @@ When they do refer to a few paragraphs of a regulation, it’s generally in digi
 > “With Windows, when you’re on a webpage, I would use the little gear and then choose Print.”
 
 > “To print, I would right-click > Print Preview.”
-### Internal users use PDFs to attach to emails or to keep a regulation handy for easy retrieval. Sometimes they will create a PDF and sometimes they will download the ‘official’ PDF. 
+#### Internal users use PDFs to attach to emails or to keep a regulation handy for easy retrieval. Sometimes they will create a PDF and sometimes they will download the ‘official’ PDF. 
 
 > “I never create a PDF. Usually, if I wanted one, I would find the official version online.”
 
 > “If I was using it regularly, I would go to copy and paste or make the PDF.”	
 
 > “I do a lot of research on topics, and I have a file system on my computer. If I was trying to save something as a PDF that I might not be able to find it again, I would put it into a folder so I can find it easily. I occasionally save something like this.”
-### Many internal users don’t understand how to create a PDF from eRegs. 
+#### Many internal users don’t understand how to create a PDF from eRegs. 
 
 > “But for information collection, if I could just save or print or convert the regulation to PDF, I would use that. Now, I have to [paste] it into OneNote or a Word doc and create the PDF from there.”
 
@@ -152,15 +152,15 @@ When they do refer to a few paragraphs of a regulation, it’s generally in digi
 
 > “[PDF?] Ctrl+P then save as PDF.”
 
-## Authoritative source 
-### Users think a lot about whether or not the source information is trustworthy, but they have different ways of assessing that. 
+### Authoritative source 
+#### Users think a lot about whether or not the source information is trustworthy, but they have different ways of assessing that. 
 
 > “One concern that we have—and this is lawyers being nervous nellys—every time you recreate it, you risk creating an error. One of the hesitations is we have this all out there. Why are we recreating it again where we could make an error? It’s one of my hesitations. If you’re going to have one place, let’s do it.”
 
 > “I stick to Lexis or an agency’s website, because sometimes you don’t know [if you’re looking at the right version]. I stick to websites I know are the authorities.”
 
 > “I felt confident that it was up to date, because I know that info gets pulled from the official online regs, which aren’t the official ones on paper, but when the online ones are updated, eRegs is updated.”
-### Internal ATF users rely on their day-to-day familiarity with regulations and related documents to understand them, and to know if the information they’re seeing is current, complete, and accurate. 
+#### Internal ATF users rely on their day-to-day familiarity with regulations and related documents to understand them, and to know if the information they’re seeing is current, complete, and accurate. 
 
 > “I knew that that section hadn’t changed recently. It’s really just trade knowledge. I work closely with the Office of Regulatory Affairs, and ATF puts out a publication/reference guide, and I’ve been tasked with updating that in 2014 and 2017.”	
 
@@ -169,8 +169,8 @@ When they do refer to a few paragraphs of a regulation, it’s generally in digi
 > “I felt confident that it was up to date, because I know that info gets pulled from the official online regs, which aren’t the official ones on paper, but when the online ones are updated, eRegs is updated.”
 
 > “Basically it’s [knowing a reg is up to date] staying in tune with notice and announcements and cross referencing with online. I get the notices via email but they are online.”
-### Internal ATF users generally look up regulations when they are responding to questions or inquiries (via email, letter, or other channel), or when they are doing investigations in the field. 
-### Often they are familiar with the regulation in general terms but want to refresh their memory or copy the exact language. 
+#### Internal ATF users generally look up regulations when they are responding to questions or inquiries (via email, letter, or other channel), or when they are doing investigations in the field. 
+#### Often they are familiar with the regulation in general terms but want to refresh their memory or copy the exact language. 
 
 > “There may be questions about “what does this mean” or “can I do X or Y under this ruling”—usually because they can’t.” 
 
@@ -188,8 +188,8 @@ When they do refer to a few paragraphs of a regulation, it’s generally in digi
 > “Rulings are the agency rulings. I haven’t seen any of these. This is really cool. I don’t know how they relate. I don’t know why these are matched with this [regulation].” 
 
 > “I almost always have tangential questions, but I never feel like I know everything.” 
-## Finding strategies
-### Users who are very familiar with a regulation will search for content by citation number. 
+### Finding strategies
+#### Users who are very familiar with a regulation will search for content by citation number. 
 
 > “A co-worker had asked for information by email, I was trying to find a specific regulation number to provide it to her. I knew kind of where it was but didn’t know the exact citation. I scrolled through the table of contents and then provided her with that information.”
 
@@ -203,21 +203,21 @@ When they do refer to a few paragraphs of a regulation, it’s generally in digi
 > “If I don’t know what I’m looking for, I pull it up online and use the search tool to look for a particular keyword. It’s in a PDF version on our website.”
 
 > “I would like to see the all of the rulings at the same time. This seems too confined, and confines me, only one section at a time. If I’m doing research on a certain issue and I’m not familiar with all of the sections, I would rather Control-F and search through it [to find what I need].”
-### Users will annotate print or PDF copies of regulations to reference them more easily.
+#### Users will annotate print or PDF copies of regulations to reference them more easily.
 
 > “We mark off sections we refer to frequently. It’s a matter of copying it and pasting it, or retyping it from paper etc. Not looking at them digitally.”
 
 > “We mark off sections we refer to frequently. It’s a matter of copying it and pasting it, or retyping it from paper etc. Not looking at them digitally.”
 
 > “ATF publication, Federal Firearms Regulations Guide. It’s online at atf.gov, and it contains rules and regulations around firearms. There are times when I keep a hard copy at my desk, and we all do that work here that do what I do.”
-## Touchpoints
-### ATF tends to get more questions when a ruling first gets released, or around topics where technology has outpaced the regulation. 
+### Touchpoints
+#### ATF tends to get more questions when a ruling first gets released, or around topics where technology has outpaced the regulation. 
 > “When a ruling first gets released, we do tend to get questions about them because a lot of it’s new.”
 
 > “I can remember naively joining ATF in 2006, firearms have been around a long time, how many questions can there be? It’s not so much about the regulations, as what we’ve seen before versus new issues. You have to take all of those tools and make an interpretation or determination if it’s a new issue.”
 
 > “Question [about] auto populating Form 4473. Background check. The question came from an internal policy discussion from a tech policy group. Basically the tech firm inquired about licensed dealers, can they scan drivers license and enter certain fields into forms. They were hired by industry members. I was away from my desk and had the book and looked it up.”
-### ATF staff refer to regulations and related documentations when responding to inquiries – they copy/paste short texts from the regulation into their letter and sometimes include links or attachments. 
+#### ATF staff refer to regulations and related documentations when responding to inquiries – they copy/paste short texts from the regulation into their letter and sometimes include links or attachments. 
 These responses can be either via email or paper letters. 
 > “If we did move to email, it would be nice to have the link to the letter and the regulation, so they could go and pull that.”
 
@@ -226,7 +226,7 @@ These responses can be either via email or paper letters.
 > “I might look up a regulation to reference it when we’re writing about something in correspondence. I might just look it up. For example, making sure either I was understanding the regulation correctly or copying the regulation to insert it into a letter. 	
 
 > “Copy and paste will likely go into the congressional process. General inquiries will go back the way they came.”
-### Field investigators go over regulations and related documents with licensees during inspections – they usually leave behind paper copies.  
+#### Field investigators go over regulations and related documents with licensees during inspections – they usually leave behind paper copies.  
 
 > “Field IOIs look them up on a daily basis and may have to look up something on the spot. 99% can speak in general terms. Depending on the industry they will need to ref the book. I had to know regs inside and out with the nature of my job.”
 
@@ -235,13 +235,13 @@ These responses can be either via email or paper letters.
 > “During a closing conference they will describe in detail violation, how, often they occurred, and will refer back to the reg. They are somewhat bombarded with the “acknowledgement” and going through material on that form IOIs will handouts, copies of guidelines, school zone safety acts, rulings, newsletter, safety and security book.”
 
 > “Me it’s [referring to regulations in job] daily application. {Hard to hear} Educate arms industry. Daily basis guide and educate folks and have access to the regs on daily basis. Education element ‘required to XYZ’”
-## Understanding
-### Legalese is still hard to understand. 
+### Understanding
+#### Legalese is still hard to understand. 
 
 > “Whether it’s the industry or general public, we hear that the regulations are hard to understand because they sound like lawyers wrote them because lawyers did write them. They’re not in plain language, so it’s in legalese.”
 
 > “After two years in law school, hopefully I can understand regulations.”
-## Internal users generally understand the status of a ruling, but it could be more explicit.
+#### Internal users generally understand the status of a ruling, but it could be more explicit.
 
 > “Status of ruling: it hasn’t been updated or rescinded. This is the most current.”
 
@@ -250,22 +250,22 @@ These responses can be either via email or paper letters.
 > “I don’t know what “amplified” meant, it must be specific jargon to ATF. Maybe it means it’s expanded by that other ruling.”
 
 > “1977-1: I’ve never seen the term “amplified.” We usually have “superseded,” and I have absolutely no idea what that means.”
-## Internal users understand the numbering system for rulings but this is not necessarily true for external users. 
+#### Internal users understand the numbering system for rulings but this is not necessarily true for external users. 
 
 > “Our rulings are numbered by years, so then we give it a number after based on the number of rulings that were made that year. Newest to oldest order on the page.”
 
 > “I’m not familiar with ATF rulings. I’m guessing they’re chronological. I’m not sure what these [appended] numbers are, I’m guessing it’s a citation to the ruling.”
-## Weaker signals
+### Weaker signals
 These are observations that came up but not frequently enough to draw any real conclusions. We should pay attention to see if they come up again in future research. 
-### A couple people were confused by the effective date at the top of the page.
+#### A couple people were confused by the effective date at the top of the page.
 
 > “Effective date: this is kind of misleading. It changes it all to 2003.”
 
 > “What’s the significance of the effective date on the site?”
-### One person wanted to be able to see all the rulings that applied to a regulation in one view.
+#### One person wanted to be able to see all the rulings that applied to a regulation in one view.
 
 > “[If you had a magic wand, what would you change?] For me, it looks like the rulings are only the rulings that apply to the section of the regulation that’s highlighted. Maybe there’s a separate place on our site to get ALL of the rulings.”
-### It can be harder to find regulations on a topic through external search engines.
+#### It can be harder to find regulations on a topic through external search engines.
 
 > “I usually start with Lexis and look at the statute, and then I’ll try to find the regulations. They’re usually harder to find, to see who has authority like what agency, etc.”
 
