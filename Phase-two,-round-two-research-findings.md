@@ -30,10 +30,12 @@
 
 There is a disconnect between how users want to find information, and how ATF currently presents it. Users want to find information that relates to an **activity** or **scenario**.
 
-[ insert slide - user questions ]
-_Caption: The thinking face emoji as an ATF user wondering, "Can I sell ammo to a person from CA if I’m in another state?", "What information is required in blocks 24-30 about the manufacture or import of the firearm on 4473?," and "Who is supposed to report a missing shipment of explosives?"_
+![The thinking face emoji as an ATF user wondering, "Can I sell ammo to a person from CA if I’m in another state?", "What information is required in blocks 24-30 about the manufacture or import of the firearm on 4473?," and "Who is supposed to report a missing shipment of explosives?](https://user-images.githubusercontent.com/10144074/29536106-821c14b2-868a-11e7-94d9-b35b8f342aad.png)
 
-Until now, ATF has organized its content by document type, which means that when a user comes to the ATF website and wonders "Can I sell ammo to a person from CA if I'm in another state?" they don't know which category in the navigation will answer their question. They don't know if it's under Rulings, Open letters, the Rules and Regulations Library, or another section. 
+Until now, ATF has organized its content by document type, which means that when a user comes to the ATF website and wonders "Can I sell ammo to a person from California if I'm in another state?" they don't know which category in the navigation will answer their question. They don't know if it's under Rulings, Open letters, the Rules and Regulations Library, or another section. 
+
+![Emoji user wondering if they can sell ammo to a person in California if they're in a different state, and getting confused by a navigation menu organized by document types.](https://user-images.githubusercontent.com/10144074/29536284-36ed2a7a-868b-11e7-8fe7-6798d1da0f44.png)
+
 
 > "You almost have to know [a document] exists in advance and many people don’t know that." 
 
@@ -89,7 +91,7 @@ For reading, users seem to prefer whatever format is easiest to read.
 
 People use a variety of techniques for sharing regulation text. Most frequently, people will use a website or PDF version to copy and paste text into an email for sharing. Somewhat less frequently they will send someone a link to a website. Sometimes they will highlight text within a PDF and attach that to an email. People will share information via printed copies, but only in person. 
 
-[insert location visualization]
+![Chart showing format preferences based on location](https://user-images.githubusercontent.com/10144074/29536107-8228ae52-868a-11e7-847a-26d473ccc241.png)
 
 Users prefer the website or a PDF while at their desk and connected to the internet. When away from their desk but still connected (say, in a meeting), they will either pull up a regulation or document on the screen (either website or PDF) or use a print copy. Offline, users will either use a PDF that they have previously downloaded or a print version. 
 
