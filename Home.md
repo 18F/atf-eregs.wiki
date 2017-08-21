@@ -39,3 +39,4 @@ I want to understand what the regulation means in terms of what I need to do.
 ### Research documents 
 - [ATF Phase 2 user research workshop](https://github.com/18F/atf-eregs/wiki/eRegs-user-research-workshop-results)
 - [ATF Phase 2, round 1 user research: Internal users – related documents, print and PDF use](https://github.com/18F/atf-eregs/wiki/Phase-two,-round-one-user-research-findings)
+- [ATF Phase 2, round 2 user research: External users – related documents, print and PDF use](https://github.com/18F/atf-eregs/wiki/Phase-two-round-two-research-findings)
