@@ -25,6 +25,9 @@ I want to be able to easily read the regulation online, on whatever device I hav
 ### Understand 
 I want to understand what the regulation means in terms of what I need to do.
 
+### Share
+I want to send the exact language of the regulation to someone else. 
+
 
 ## Phase 1
 
